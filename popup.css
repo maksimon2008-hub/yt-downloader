@@ -1,0 +1,35 @@
+:root{color-scheme:dark;--bg:#101114;--panel:#181a20;--panel2:#20232b;--line:#2b2e37;--muted:#858a98;--text:#f4f5f7;--red:#f0444c;--red2:#ff6268;--green:#61d6a1}
+*{box-sizing:border-box}
+body{margin:0;width:390px;min-height:580px;background:var(--bg);color:var(--text);font:13px/1.45 Inter,Segoe UI,Arial,sans-serif}
+button,input{font:inherit}
+button{cursor:pointer}
+.app{padding:20px 19px 14px}
+.topbar,.brand,.section-head,.video-row,.recent-head,footer{display:flex;align-items:center;justify-content:space-between}
+.brand{justify-content:flex-start;gap:10px}
+.brand-mark{width:34px;height:34px;border-radius:11px;background:linear-gradient(145deg,#ff6268,#c91f32);display:grid;place-items:center;box-shadow:0 5px 18px #e5323b33}
+.brand-mark span{width:0;height:0;border-top:6px solid transparent;border-bottom:6px solid transparent;border-left:10px solid white;margin-left:3px}
+.brand-name{font-size:12px;font-weight:850;letter-spacing:1.2px}.brand-name span{color:#ff6268;margin-left:4px}
+.brand-sub{font-size:8px;letter-spacing:2px;color:var(--muted);margin-top:1px}
+.icon-button{width:32px;height:32px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:#c9cbd2;font-size:17px}
+.intro{padding:27px 1px 19px}
+.eyebrow{font-size:9px;letter-spacing:1.7px;color:#a6a9b2;font-weight:700}.eyebrow i,.live-dot{display:inline-block;width:6px;height:6px;background:var(--green);border-radius:50%;margin-right:7px;box-shadow:0 0 9px #61d6a188}
+h1{font-size:30px;line-height:1.03;letter-spacing:-1.3px;margin:12px 0 9px;font-weight:800}h1 span{color:#858a98}
+.intro p{color:var(--muted);font-size:11px;margin:0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:14px;margin-bottom:11px}
+.section-head{font-size:9px;letter-spacing:1.4px;color:#a4a8b2;font-weight:750;margin-bottom:13px}
+.pill{font-size:8px;letter-spacing:.5px;padding:4px 7px;border-radius:6px;background:#252831;color:#aeb2bd}
+.video-row{justify-content:flex-start;gap:10px}
+.video-icon{width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:#302126;color:#ff646b;font-size:12px}
+.video-meta{min-width:0;display:flex;flex-direction:column;gap:3px}.video-meta strong{font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:275px}.video-meta small{font-size:9px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:275px}
+.page-note{margin-top:12px;padding:9px 10px;background:#20232b;border-radius:8px;color:#aeb2bd;font-size:10px}
+.secondary-button{width:100%;margin-top:9px;padding:9px;border:1px solid #3b3035;background:#2a2025;color:#ff8b90;border-radius:8px;text-align:left;font-size:10px}.secondary-button span{float:right}.hidden{display:none!important}
+label{display:block;color:#aeb2bd;font-size:10px;margin-bottom:6px}label span{color:#6e7380}
+.url-wrap{display:flex;gap:6px}.url-wrap input,.format-row input{width:100%;min-width:0;background:#101217;border:1px solid #30333d;border-radius:8px;padding:10px;color:var(--text);outline:none;font-size:10px}.url-wrap input:focus,.format-row input:focus{border-color:#b9444c}.url-wrap button{width:35px;border:1px solid #30333d;background:#242730;color:#d4d6dc;border-radius:8px;font-size:17px}
+.format-row{margin-top:10px}.format-row input{padding:9px}
+.primary-button{width:100%;margin-top:13px;border:0;border-radius:9px;padding:11px;background:linear-gradient(100deg,#ef414a,#d72f3c);color:white;font-weight:750;box-shadow:0 6px 16px #ed394522}.primary-button span{font-size:16px;margin-right:6px}
+.fineprint{font-size:9px;color:#777d89;line-height:1.45;margin:9px 1px 0}
+.status{font-size:10px;margin-top:10px;padding:8px 9px;border-radius:7px;background:#202b29;color:#8ce0bb}.status.error{background:#302124;color:#ff9da2}
+.recent{padding:5px 1px}.recent-head{margin-bottom:9px}.recent-head h2{font-size:12px;margin:0}.recent-head button{border:0;background:none;color:#858a98;font-size:9px}
+.download-list{display:flex;flex-direction:column;gap:6px}.empty{border:1px dashed #30333d;border-radius:10px;padding:15px;text-align:center;color:#747987;font-size:10px}
+.download-item{background:#181a20;border:1px solid #292c35;border-radius:9px;padding:9px 10px}.download-item strong{display:block;font-size:10px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.download-item small{font-size:9px;color:var(--muted)}.progress{height:3px;background:#30333d;border-radius:5px;margin-top:7px;overflow:hidden}.progress span{display:block;height:100%;background:var(--green)}
+footer{margin-top:17px;padding-top:10px;border-top:1px solid #24262d;color:#666c78;font-size:8px;letter-spacing:1px}
