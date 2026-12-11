@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YT Downloader</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark"><span></span></div>
+        <div><div class="brand-name">YT<span>DOWNLOADER</span></div><div class="brand-sub">DOWNLOAD MANAGER</div></div>
+      </div>
+      <button class="icon-button" id="openDownloads" title="Открыть загрузки" aria-label="Открыть загрузки">↗</button>
+    </header>
+
+    <section class="intro">
+      <div class="eyebrow"><i></i> ВАШ МЕДИА-МЕНЕДЖЕР</div>
+      <h1>Загрузки<br><span>без лишнего.</span></h1>
+      <p>Сохраняйте медиафайлы, которые вам разрешено скачивать.</p>
+    </section>
+
+    <section class="current card">
+      <div class="section-head"><span>ТЕКУЩАЯ ВКЛАДКА</span><span class="live-dot"></span></div>
+      <div class="video-row">
+        <div class="video-icon">▶</div>
+        <div class="video-meta"><strong id="pageTitle">Проверяем страницу…</strong><small id="pageUrl">Откройте страницу YouTube</small></div>
+      </div>
+      <div class="page-note" id="pageNote">Если это ваш ролик, скачайте оригинал через YouTube Studio.</div>
+      <button class="secondary-button hidden" id="openStudio">Открыть YouTube Studio <span>↗</span></button>
+    </section>
+
+    <section class="download card">
+      <div class="section-head"><span>ПРЯМАЯ ССЫЛКА НА ФАЙЛ</span><span class="pill">HTTP / HTTPS</span></div>
+      <label for="fileUrl">URL медиафайла</label>
+      <div class="url-wrap"><input id="fileUrl" type="url" placeholder="https://example.com/video.mp4" autocomplete="off"><button id="pasteUrl" title="Вставить">↳</button></div>
+      <div class="format-row"><div><label for="filename">Имя файла <span>(необязательно)</span></label><input id="filename" type="text" placeholder="my-video.mp4"></div></div>
+      <button class="primary-button" id="downloadButton"><span>↓</span> Скачать файл</button>
+      <p class="fineprint">Используйте только ссылки на файлы, которые вы вправе загружать. Качество и формат определяются источником.</p>
+      <div class="status hidden" id="status"></div>
+    </section>
+
+    <section class="recent">
+      <div class="recent-head"><h2>Последние загрузки</h2><button id="clearHistory">Очистить</button></div>
+      <div id="downloadList" class="download-list"><div class="empty">Пока здесь пусто</div></div>
+    </section>
+    <footer><span>YT DOWNLOADER</span><span>v0.1.0 · LOCAL</span></footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
